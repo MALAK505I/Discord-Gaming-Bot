@@ -1,0 +1,31 @@
+{
+  "name": "discord-gaming-bot",
+  "version": "1.0.0",
+  "description": "Discord Gaming Bot - XP, Levels, Economy, LFG, Tournaments",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "migrate": "prisma migrate dev",
+    "db:push": "prisma db push"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "gaming",
+    "xp",
+    "levels"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1",
+    "prisma": "^5.8.0",
+    "@prisma/client": "^5.8.0"
+  },
+  "devDependencies": {
+    "prisma": "^5.8.0"
+  }
+}
